@@ -41,7 +41,7 @@ Backend API for a campus marketplace where students order services from vendors 
 | ID | Method and path |
 |---|---|
 | A2 | `POST /api/{path}/save`, `GET /api/{path}/all`, `GET /api/{path}/{id}`, `PUT /api/{path}/update/{id}`, `DELETE /api/{path}/delete/{id}` where `{path}` is `service-types`, `kiosks`, `vendors`, `students`, `service-orders` |
-| B1 | `GET /api/students/by-lastname?lastName=` |
+| B1 | `GET /api/students/by-last-name?lastName=` |
 | B2 | `GET /api/service-orders/by-status?status=` |
 | B3 | `GET /api/service-orders/between?start=&end=` |
 | C1 | `GET /api/vendors/by-service-type?name=` |
