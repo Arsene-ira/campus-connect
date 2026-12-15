@@ -53,7 +53,7 @@ public class StudentController {
         return new ResponseEntity<>(msg, HttpStatus.OK);
     }
     //b1
-    @GetMapping("/by-lastname")
+    @GetMapping("/by-last-name")
     public ResponseEntity<List<Student>> getByLastName(@RequestParam String lastName){
         return new ResponseEntity<>(service.getByLastName(lastName), HttpStatus.OK);
     }
