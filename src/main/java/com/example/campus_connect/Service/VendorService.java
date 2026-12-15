@@ -41,8 +41,6 @@ public class VendorService {
         old.setOwnerName(newData.getOwnerName());
         old.setBusinessName(newData.getBusinessName());
         old.setPhone(newData.getPhone());
-        old.setServiceTypes(newData.getServiceTypes());
-        old.setKiosk(newData.getKiosk());
         repo.save(old);
         return "Vendor Updated successfully";
     }
